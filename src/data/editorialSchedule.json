@@ -322,6 +322,31 @@
           "https://help.ourdream.ai/en/articles/8747009"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "ourdream-replace-franchise-shorthand-with-original-character-design",
+      "title": "How to Rewrite a Franchise-Based OurDream Character Brief",
+      "readerQuestion": "How to Rewrite a Franchise-Based OurDream Character Brief",
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "notBefore": "2027-01-05T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "8f70c590d128b2c20ddad12f57d898e7afde54cffa25f2ae91abbef5eecbdee2",
+      "wordCount": 281,
+      "editorialIntent": "Keep the role that makes a character interesting while giving the public profile an original appearance, setting, and premise.",
+      "sources": [
+        [
+          "help.ourdream.ai — 7617857",
+          "https://help.ourdream.ai/en/articles/7617857"
+        ],
+        [
+          "help.ourdream.ai — 11104449",
+          "https://help.ourdream.ai/en/articles/11104449"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

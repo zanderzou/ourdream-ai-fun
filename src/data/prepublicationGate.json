@@ -579,6 +579,58 @@
       ],
       "observations": [],
       "certificateDigest": "3c1f7392689f668c1dacbfe5afb6c7dd2dc484adb7b373647df5a034f9629dc1"
+    },
+    "ourdream-replace-franchise-shorthand-with-original-character-design": {
+      "schemaVersion": 1,
+      "domain": "ourdream-ai.fun",
+      "slug": "ourdream-replace-franchise-shorthand-with-original-character-design",
+      "order": 13,
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "activationAt": "2027-01-05T09:00:00.000Z",
+      "contentSha256": "8f70c590d128b2c20ddad12f57d898e7afde54cffa25f2ae91abbef5eecbdee2",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:46:31.677Z",
+      "factsCheckedAt": "2026-12-01T09:46:31.677Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "help.ourdream.ai — 7617857",
+          "url": "https://help.ourdream.ai/en/articles/7617857",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/ourdream-replace-franchise-shorthand-with-original-character-design.json",
+              "sha256": "9f15d2aadc607e387a0fb11eec4b53a18263173a55bfe6fe28b9d751c99b5107"
+            }
+          ]
+        },
+        {
+          "name": "help.ourdream.ai — 11104449",
+          "url": "https://help.ourdream.ai/en/articles/11104449",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/ourdream-replace-franchise-shorthand-with-original-character-design.json",
+              "sha256": "9f15d2aadc607e387a0fb11eec4b53a18263173a55bfe6fe28b9d751c99b5107"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "33226b4b9899d56a11f8480fabfe2e6ad498830174f6921457378989a0090625"
     }
   }
 }

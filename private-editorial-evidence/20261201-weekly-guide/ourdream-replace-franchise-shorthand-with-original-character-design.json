@@ -1,0 +1,54 @@
+{
+  "domain": "ourdream-ai.fun",
+  "slug": "ourdream-replace-franchise-shorthand-with-original-character-design",
+  "order": 13,
+  "releaseAt": "2027-01-05T09:00:00.000Z",
+  "reviewedAt": "2026-12-01T09:46:31.677Z",
+  "contentSha256": "8f70c590d128b2c20ddad12f57d898e7afde54cffa25f2ae91abbef5eecbdee2",
+  "readerTask": "Keep the role that makes a character interesting while giving the public profile an original appearance, setting, and premise.",
+  "sources": [
+    {
+      "url": "https://help.ourdream.ai/en/articles/7617857",
+      "note": "OurDream lists examples of franchise and named character references that can affect public visibility.",
+      "checkedAt": "2026-12-01",
+      "name": "help.ourdream.ai — 7617857"
+    },
+    {
+      "url": "https://help.ourdream.ai/en/articles/11104449",
+      "note": "OurDream explains the limits on uploading photo references.",
+      "checkedAt": "2026-12-01",
+      "name": "help.ourdream.ai — 11104449"
+    }
+  ],
+  "articleReview": {
+    "domain": "ourdream-ai.fun",
+    "slug": "ourdream-replace-franchise-shorthand-with-original-character-design",
+    "guideSha256": "0278f7b7d902ff4b1c5bb5ca72a87c753fc828e2405b9632da32f79bac6d716a",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "Separates a franchise character's story function from distinctive names, symbols and design. It promises no public approval.",
+    "checkedAt": "2026-12-01T09:08:45.861Z",
+    "sourceUrls": [
+      "https://help.ourdream.ai/en/articles/7617857",
+      "https://help.ourdream.ai/en/articles/11104449"
+    ],
+    "nearbyTopicsReviewed": [
+      "ourdream-original-public-character-review-status",
+      "ourdream-delete-account-public-character-retention",
+      "ourdream-prep-text-only-character-reference-sheet"
+    ]
+  },
+  "illustration": {
+    "alt": "An original night courier wears a copper cape and carries a hand-cranked lamp beside a punched-paper route map.",
+    "sha256": "52ee806715ea5167d469b8028b78f8ad6cd54aac374b8198e856fbfc6cab0331",
+    "path": "public/assets/editorial-ourdream-replace-franchise-shorthand-with-original-character-design.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-6976f833-2813-4b18-af6c-a9d85e0b0f31.png",
+    "checkedAt": "2026-12-01T09:27:52.212749+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}
