@@ -347,6 +347,35 @@
           "https://help.ourdream.ai/en/articles/11104449"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "ourdream-image-prompt-show-hand-supporting-prop",
+      "title": "Show Which Hand Supports a Prop in an OurDream Image",
+      "readerQuestion": "How can I prompt and review an OurDream image where one hand visibly supports a small object?",
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "notBefore": "2027-01-12T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "b2ced425f17eddc4312be894a0574b589a14e43cb269b86e1c086cd0e008f144",
+      "wordCount": 1046,
+      "editorialIntent": "Specify a simple contact point in an original OurDream portrait prompt, then inspect whether the finished prop is visibly supported by a hand or a surface.",
+      "sources": [
+        [
+          "OurDream Help: How to write better prompts for quality results",
+          "https://help.ourdream.ai/en/articles/8747009"
+        ],
+        [
+          "OurDream Help: Can I upload photos for characters/generations?",
+          "https://help.ourdream.ai/en/articles/11104449"
+        ],
+        [
+          "Adobe: Get started on storyboarding",
+          "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

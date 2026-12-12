@@ -631,6 +631,73 @@
       ],
       "observations": [],
       "certificateDigest": "33226b4b9899d56a11f8480fabfe2e6ad498830174f6921457378989a0090625"
+    },
+    "ourdream-image-prompt-show-hand-supporting-prop": {
+      "schemaVersion": 1,
+      "domain": "ourdream-ai.fun",
+      "slug": "ourdream-image-prompt-show-hand-supporting-prop",
+      "order": 14,
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "activationAt": "2027-01-12T09:00:00.000Z",
+      "contentSha256": "b2ced425f17eddc4312be894a0574b589a14e43cb269b86e1c086cd0e008f144",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:18:48.637Z",
+      "factsCheckedAt": "2026-12-12T03:18:48.637Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "OurDream Help: How to write better prompts for quality results",
+          "url": "https://help.ourdream.ai/en/articles/8747009",
+          "checkedAt": "2026-12-12T03:16:17.831Z",
+          "supports": "Official prompting guidance establishes how written descriptions can specify visible scene details.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/ourdream-image-prompt-show-hand-supporting-prop.json",
+              "sha256": "dbcf424e411434037430822f61f18b869699b3798fd8067f840470ba16a728c6"
+            }
+          ]
+        },
+        {
+          "name": "OurDream Help: Can I upload photos for characters/generations?",
+          "url": "https://help.ourdream.ai/en/articles/11104449",
+          "checkedAt": "2026-12-12T03:16:17.831Z",
+          "supports": "Official guidance separates text generation and supported image input; worked example uses an original text description only.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/ourdream-image-prompt-show-hand-supporting-prop.json",
+              "sha256": "dbcf424e411434037430822f61f18b869699b3798fd8067f840470ba16a728c6"
+            }
+          ]
+        },
+        {
+          "name": "Adobe: Get started on storyboarding",
+          "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+          "checkedAt": "2026-12-12T03:16:17.831Z",
+          "supports": "Planning simple frames helps communicate visible action and object relationships.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/ourdream-image-prompt-show-hand-supporting-prop.json",
+              "sha256": "dbcf424e411434037430822f61f18b869699b3798fd8067f840470ba16a728c6"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "27c53f4f594fc1fd894e6a67d17a421af154f73d80023f45f923cb7a1ef20ef3"
     }
   }
 }

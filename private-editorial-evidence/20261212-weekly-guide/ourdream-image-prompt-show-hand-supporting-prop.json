@@ -1,0 +1,52 @@
+{
+  "domain": "ourdream-ai.fun",
+  "slug": "ourdream-image-prompt-show-hand-supporting-prop",
+  "reviewedAt": "2026-12-12T03:18:48.637Z",
+  "releaseAt": "2027-01-12T09:00:00.000Z",
+  "contentSha256": "b2ced425f17eddc4312be894a0574b589a14e43cb269b86e1c086cd0e008f144",
+  "bodyWords": 1046,
+  "sources": [
+    {
+      "name": "OurDream Help: How to write better prompts for quality results",
+      "url": "https://help.ourdream.ai/en/articles/8747009",
+      "checkedAt": "2026-12-12T03:16:17.831Z",
+      "supports": "Official prompting guidance establishes how written descriptions can specify visible scene details."
+    },
+    {
+      "name": "OurDream Help: Can I upload photos for characters/generations?",
+      "url": "https://help.ourdream.ai/en/articles/11104449",
+      "checkedAt": "2026-12-12T03:16:17.831Z",
+      "supports": "Official guidance separates text generation and supported image input; worked example uses an original text description only."
+    },
+    {
+      "name": "Adobe: Get started on storyboarding",
+      "url": "https://www.adobe.com/creativecloud/video/discover/storyboarding.html",
+      "checkedAt": "2026-12-12T03:16:17.831Z",
+      "supports": "Planning simple frames helps communicate visible action and object relationships."
+    }
+  ],
+  "editorialReview": {
+    "bodyWordCount": 1046,
+    "standard": "portfolio-basic-quality-20261027",
+    "scores": {
+      "intent": 4,
+      "facts": 4,
+      "independentValue": 4,
+      "image": 4,
+      "readability": 4,
+      "delivery": 4
+    },
+    "basis": "The invented tray scene distinguishes supporting and steadying hands, purposeful crop, and under-edge artifact checks; no service test or exact hand control asserted.",
+    "exampleType": "Original illustrative example",
+    "productTestClaims": false,
+    "remainingChecks": "Native site integration, desktop/mobile rendering, and publication verification."
+  },
+  "readerTask": "How can I prompt and review an OurDream image where one hand visibly supports a small object?",
+  "illustration": {
+    "path": "public/assets/editorial-ourdream-image-prompt-show-hand-supporting-prop.webp",
+    "sha256": "a62d25c7c0884d81ab64b08b0752d656ddebac8e7c13df407b01a8cc695d3ff9",
+    "alt": "One tray touches a palm underneath while a tray in the other example is separated from the nearest hand by a gap.",
+    "originalSha256": "2fde0096df0792fbb4851bce20a23c20c379a40cda92cde0e881fc7da0351582"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
