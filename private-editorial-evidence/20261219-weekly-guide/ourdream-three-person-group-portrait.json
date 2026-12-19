@@ -1,0 +1,35 @@
+{
+  "domain": "ourdream-ai.fun",
+  "slug": "ourdream-three-person-group-portrait",
+  "reviewedAt": "2026-12-19T16:00:11.800Z",
+  "releaseAt": "2027-01-19T09:00:00.000Z",
+  "contentSha256": "fcfd8feb1482c6fc6de0fd833a3b7959fe2f3dec339fa02ceaa38c6d95608840",
+  "bodyWords": 1048,
+  "sources": [
+    {
+      "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "checkedAt": "2026-12-19T15:14:52.917Z",
+      "supports": "Active phrasing and specific references in a scene description."
+    },
+    {
+      "name": "ImageMagick | Command-line Options",
+      "url": "https://imagemagick.org/script/command-line-options.php",
+      "checkedAt": "2026-12-19T15:15:04.121Z",
+      "supports": "Resizing and drawing on a proof for composition checks."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Independent stage blocking exercise involving a fictional dinner meeting. No assertion of supported character counts or controls.",
+    "wordCount": 1048
+  },
+  "readerTask": "How do I arrange three original characters so the viewer can follow a conversation in a single picture?",
+  "illustration": {
+    "path": "public/assets/editorial-ourdream-three-person-group-portrait.webp",
+    "sha256": "8240582c8d377fb932a426c997d09c9166268466dae1aac7c69b94c438bedad0",
+    "alt": "Three adults form a triangle around a map while one watches another for a reaction.",
+    "originalSha256": "0b13a691c8b4354cc730d9a468931258ee0791c597bbe8b16bf90080ebdab521"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

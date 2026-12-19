@@ -698,6 +698,60 @@
       ],
       "observations": [],
       "certificateDigest": "27c53f4f594fc1fd894e6a67d17a421af154f73d80023f45f923cb7a1ef20ef3"
+    },
+    "ourdream-three-person-group-portrait": {
+      "schemaVersion": 1,
+      "domain": "ourdream-ai.fun",
+      "slug": "ourdream-three-person-group-portrait",
+      "order": 15,
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "activationAt": "2027-01-19T09:00:00.000Z",
+      "contentSha256": "fcfd8feb1482c6fc6de0fd833a3b7959fe2f3dec339fa02ceaa38c6d95608840",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T16:00:11.800Z",
+      "factsCheckedAt": "2026-12-19T16:00:11.800Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+          "checkedAt": "2026-12-19T15:14:52.917Z",
+          "supports": "Active phrasing and specific references in a scene description.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/ourdream-three-person-group-portrait.json",
+              "sha256": "8923ba73149a49bcce6cf918e78c1a93b8325f3088f042547e57d216359ef8f7"
+            }
+          ]
+        },
+        {
+          "name": "ImageMagick | Command-line Options",
+          "url": "https://imagemagick.org/script/command-line-options.php",
+          "checkedAt": "2026-12-19T15:15:04.121Z",
+          "supports": "Resizing and drawing on a proof for composition checks.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/ourdream-three-person-group-portrait.json",
+              "sha256": "8923ba73149a49bcce6cf918e78c1a93b8325f3088f042547e57d216359ef8f7"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "6d4205972f397d0dc91a3b7f3f13384620a4a81b41c27462bc82e8801e17bab6"
     }
   }
 }

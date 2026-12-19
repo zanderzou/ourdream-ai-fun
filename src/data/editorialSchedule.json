@@ -376,6 +376,31 @@
           "https://www.adobe.com/creativecloud/video/discover/storyboarding.html"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "ourdream-three-person-group-portrait",
+      "title": "Arrange Three Characters Around an OurDream Story Table",
+      "readerQuestion": "How do I arrange three original characters so the viewer can follow a conversation in a single picture?",
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "notBefore": "2027-01-19T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-20",
+      "reviewedSha256": "fcfd8feb1482c6fc6de0fd833a3b7959fe2f3dec339fa02ceaa38c6d95608840",
+      "wordCount": 1048,
+      "editorialIntent": "Block a three person scene with a planner, a skeptic and a quiet observer. Keep every face visible and make it clear whose reaction matters.",
+      "sources": [
+        [
+          "Sentence Clarity - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+        ],
+        [
+          "ImageMagick | Command-line Options",
+          "https://imagemagick.org/script/command-line-options.php"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
