@@ -1,0 +1,41 @@
+{
+  "domain": "ourdream-ai.fun",
+  "slug": "ourdream-shortest-person-group-portrait",
+  "reviewedAt": "2026-12-30T00:27:34.556Z",
+  "releaseAt": "2027-02-02T09:00:00.000Z",
+  "contentSha256": "d15cda9bf448a2238c476650c7d9340afe29d68bcacac986e51b0fb371008607",
+  "bodyWords": 1052,
+  "sources": [
+    {
+      "name": "Adobe, How to take family photos",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/family-photo-poses",
+      "checkedAt": "2026-12-30T00:23:05.000Z",
+      "supports": "Positions for subjects of different heights. The article adapts the staging idea to an adult fictional cast."
+    },
+    {
+      "name": "Adobe, Tips for effective hand poses and sitting poses",
+      "url": "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html",
+      "checkedAt": "2026-12-30T00:23:05.000Z",
+      "supports": "Chair height, foot contact, angle of view and hand placement in portrait composition."
+    },
+    {
+      "name": "BYU Idaho ART 110, Basic Perspective: Eye Level and Horizon Line",
+      "url": "https://courses.byui.edu/art110_new/art110/week01/eye_level.html",
+      "checkedAt": "2026-12-30T00:03:27.000Z",
+      "supports": "Eye level relative to a scene and indoor reference line."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Design exercise for a fictional adult band portrait. Differentiates clear facial gaps from perceived height or status and verifies crops and sight lines. No body prescriptions or app feature claims.",
+    "wordCount": 1052
+  },
+  "readerTask": "How do I keep the shortest adult in a group picture visible without making the arrangement look forced?",
+  "illustration": {
+    "path": "public/assets/editorial-ourdream-shortest-person-group-portrait.webp",
+    "sha256": "117914f766cd2a28b5d641390daaf4d6e42bbb6c8ea38cccf224a9dd0b7d974d",
+    "alt": "The shortest adult stands behind a tall shoulder at first. Sliding the line of people sideways opens a clear space for the shorter performer between two jackets.",
+    "originalSha256": "ee17fbae7bcfa93a3a5a4fa32b833c65df0ae6a7bb3dba0c7ab98e96ff8ce8ae"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

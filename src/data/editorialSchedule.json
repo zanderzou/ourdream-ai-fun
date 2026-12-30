@@ -401,6 +401,64 @@
           "https://imagemagick.org/script/command-line-options.php"
         ]
       ]
+    },
+    {
+      "order": 16,
+      "slug": "ourdream-seated-pose-floor-chair",
+      "title": "Seat an OurDream Character Without Floating Feet",
+      "readerQuestion": "How do I make a seated OurDream character look supported by a chair and grounded on the floor?",
+      "releaseAt": "2027-01-26T09:00:00.000Z",
+      "notBefore": "2027-01-26T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "dcbdc40c02de91bf7268bd36050fa53872197c131fdb87f23bf3071f47808c96",
+      "wordCount": 1064,
+      "editorialIntent": "Draw the floor, the top of the chair and one supporting foot before the face. Use a side sketch to correct a seated OurDream character pose.",
+      "sources": [
+        [
+          "Adobe, Tips for effective hand poses and sitting poses",
+          "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html"
+        ],
+        [
+          "BYU Idaho ART 110, Basic Perspective: Eye Level and Horizon Line",
+          "https://courses.byui.edu/art110_new/art110/week01/eye_level.html"
+        ],
+        [
+          "How to Draw Comics Academy, Drawing Figures in Perspective",
+          "https://www.howtodrawcomicsacademy.com/post/drawing-figures-in-perspective"
+        ]
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "ourdream-shortest-person-group-portrait",
+      "title": "Keep the Shortest Person Visible in an OurDream Group",
+      "readerQuestion": "How do I keep the shortest adult in a group picture visible without making the arrangement look forced?",
+      "releaseAt": "2027-02-02T09:00:00.000Z",
+      "notBefore": "2027-02-02T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "d15cda9bf448a2238c476650c7d9340afe29d68bcacac986e51b0fb371008607",
+      "wordCount": 1052,
+      "editorialIntent": "Arrange an adult band for a group portrait. Open a gap between shoulders, save space for the singer and test the final crop before adding props.",
+      "sources": [
+        [
+          "Adobe, How to take family photos",
+          "https://www.adobe.com/creativecloud/photography/discover/family-photo-poses"
+        ],
+        [
+          "Adobe, Tips for effective hand poses and sitting poses",
+          "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html"
+        ],
+        [
+          "BYU Idaho ART 110, Basic Perspective: Eye Level and Horizon Line",
+          "https://courses.byui.edu/art110_new/art110/week01/eye_level.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

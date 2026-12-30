@@ -1,0 +1,41 @@
+{
+  "domain": "ourdream-ai.fun",
+  "slug": "ourdream-seated-pose-floor-chair",
+  "reviewedAt": "2026-12-30T00:27:34.401Z",
+  "releaseAt": "2027-01-26T09:00:00.000Z",
+  "contentSha256": "dcbdc40c02de91bf7268bd36050fa53872197c131fdb87f23bf3071f47808c96",
+  "bodyWords": 1064,
+  "sources": [
+    {
+      "name": "Adobe, Tips for effective hand poses and sitting poses",
+      "url": "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html",
+      "checkedAt": "2026-12-30T00:23:05.000Z",
+      "supports": "Chair height, foot contact, angle of view and hand placement in portrait composition."
+    },
+    {
+      "name": "BYU Idaho ART 110, Basic Perspective: Eye Level and Horizon Line",
+      "url": "https://courses.byui.edu/art110_new/art110/week01/eye_level.html",
+      "checkedAt": "2026-12-30T00:03:27.000Z",
+      "supports": "Eye level relative to a scene and indoor reference line."
+    },
+    {
+      "name": "How to Draw Comics Academy, Drawing Figures in Perspective",
+      "url": "https://www.howtodrawcomicsacademy.com/post/drawing-figures-in-perspective",
+      "checkedAt": "2026-12-30T00:03:27.000Z",
+      "supports": "Placing upright figures at different depths with one horizon."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Original seated violin repairer. Distinguishes viewpoint, apparent contact and purposeful raised feet. Drawing exercise for an adult fictional character, with no ergonomic or app claims.",
+    "wordCount": 1064
+  },
+  "readerTask": "How do I make a seated OurDream character look supported by a chair and grounded on the floor?",
+  "illustration": {
+    "path": "public/assets/editorial-ourdream-seated-pose-floor-chair.webp",
+    "sha256": "6091b2dee94654d467a63a11f99274e2bbd7ac09a8d3f166a869141e2ba76e20",
+    "alt": "In side view the seated figure meets the seat top and the sole meets the same floor as the chair legs. Orange circles mark both contacts.",
+    "originalSha256": "55e704d1bbb8137ecd9bc759dee52393463624c2265f1fb4649e8eee1e6b6476"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

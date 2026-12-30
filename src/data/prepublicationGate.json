@@ -752,6 +752,140 @@
       ],
       "observations": [],
       "certificateDigest": "6d4205972f397d0dc91a3b7f3f13384620a4a81b41c27462bc82e8801e17bab6"
+    },
+    "ourdream-seated-pose-floor-chair": {
+      "schemaVersion": 1,
+      "domain": "ourdream-ai.fun",
+      "slug": "ourdream-seated-pose-floor-chair",
+      "order": 16,
+      "releaseAt": "2027-01-26T09:00:00.000Z",
+      "activationAt": "2027-01-26T09:00:00.000Z",
+      "contentSha256": "dcbdc40c02de91bf7268bd36050fa53872197c131fdb87f23bf3071f47808c96",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:27:34.401Z",
+      "factsCheckedAt": "2026-12-30T00:27:34.401Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Adobe, Tips for effective hand poses and sitting poses",
+          "url": "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html",
+          "checkedAt": "2026-12-30T00:23:05.000Z",
+          "supports": "Chair height, foot contact, angle of view and hand placement in portrait composition.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/ourdream-seated-pose-floor-chair.json",
+              "sha256": "1eea538ef08965f065dc1bead9cb47ea3fbd508ccd89bb03d87a0cb58906a382"
+            }
+          ]
+        },
+        {
+          "name": "BYU Idaho ART 110, Basic Perspective: Eye Level and Horizon Line",
+          "url": "https://courses.byui.edu/art110_new/art110/week01/eye_level.html",
+          "checkedAt": "2026-12-30T00:03:27.000Z",
+          "supports": "Eye level relative to a scene and indoor reference line.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/ourdream-seated-pose-floor-chair.json",
+              "sha256": "1eea538ef08965f065dc1bead9cb47ea3fbd508ccd89bb03d87a0cb58906a382"
+            }
+          ]
+        },
+        {
+          "name": "How to Draw Comics Academy, Drawing Figures in Perspective",
+          "url": "https://www.howtodrawcomicsacademy.com/post/drawing-figures-in-perspective",
+          "checkedAt": "2026-12-30T00:03:27.000Z",
+          "supports": "Placing upright figures at different depths with one horizon.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/ourdream-seated-pose-floor-chair.json",
+              "sha256": "1eea538ef08965f065dc1bead9cb47ea3fbd508ccd89bb03d87a0cb58906a382"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "d18fe3a5def81f06dddab002aa91a1cc6d2b28e415491db31f1875c65091f2ed"
+    },
+    "ourdream-shortest-person-group-portrait": {
+      "schemaVersion": 1,
+      "domain": "ourdream-ai.fun",
+      "slug": "ourdream-shortest-person-group-portrait",
+      "order": 17,
+      "releaseAt": "2027-02-02T09:00:00.000Z",
+      "activationAt": "2027-02-02T09:00:00.000Z",
+      "contentSha256": "d15cda9bf448a2238c476650c7d9340afe29d68bcacac986e51b0fb371008607",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:27:34.556Z",
+      "factsCheckedAt": "2026-12-30T00:27:34.556Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Adobe, How to take family photos",
+          "url": "https://www.adobe.com/creativecloud/photography/discover/family-photo-poses",
+          "checkedAt": "2026-12-30T00:23:05.000Z",
+          "supports": "Positions for subjects of different heights. The article adapts the staging idea to an adult fictional cast.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/ourdream-shortest-person-group-portrait.json",
+              "sha256": "80b51b54d68208d284d583c4b192d07ee92124ecd31b77b2742f657d534de506"
+            }
+          ]
+        },
+        {
+          "name": "Adobe, Tips for effective hand poses and sitting poses",
+          "url": "https://www.adobe.com/au/creativecloud/photography/discover/sitting-poses-and-hand-poses.html",
+          "checkedAt": "2026-12-30T00:23:05.000Z",
+          "supports": "Chair height, foot contact, angle of view and hand placement in portrait composition.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/ourdream-shortest-person-group-portrait.json",
+              "sha256": "80b51b54d68208d284d583c4b192d07ee92124ecd31b77b2742f657d534de506"
+            }
+          ]
+        },
+        {
+          "name": "BYU Idaho ART 110, Basic Perspective: Eye Level and Horizon Line",
+          "url": "https://courses.byui.edu/art110_new/art110/week01/eye_level.html",
+          "checkedAt": "2026-12-30T00:03:27.000Z",
+          "supports": "Eye level relative to a scene and indoor reference line.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/ourdream-shortest-person-group-portrait.json",
+              "sha256": "80b51b54d68208d284d583c4b192d07ee92124ecd31b77b2742f657d534de506"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "d2271e6e7598b39b64c4d5e3bfb87f017fca75cb9bcdab97ef90e11e3419ff9f"
     }
   }
 }
